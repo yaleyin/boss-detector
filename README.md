@@ -1,4 +1,4 @@
-# Boss Detector
+﻿# Boss Detector
 
 **English** | [简体中文](README.zh-CN.md)
 
@@ -27,18 +27,18 @@ Boss Detector is a Windows desktop app that learns a person from photos and moni
 
 Get the latest release from the [v0.2.0 release page](https://github.com/yaleyin/boss-detector/releases/tag/v0.2.0):
 
-- Windows installer: `Boss Detector_0.2.0_x64-setup.exe`
+- Windows installer: `Boss.Detector_0.2.0_x64-setup.exe`
 - Checksum file: `SHA256SUMS.txt` (attached to the release)
 
 **SHA-256**
 
-- `Boss Detector_0.2.0_x64-setup.exe` — `8904222c87cbdb395b4394ccab12ff5160f8f531bad2428bbc0b7d321af9cc83` (22,037,586 bytes / 21.02 MiB)
+- `Boss.Detector_0.2.0_x64-setup.exe` — `8904222c87cbdb395b4394ccab12ff5160f8f531bad2428bbc0b7d321af9cc83` (22,037,586 bytes / 21.02 MiB)
 - `boss-detector.exe` — `651af6e1b69f5ad472ea0c97b47056cd9eb8d8ba1c882076be2622a1b8520f33` (7,558,144 bytes / 7.21 MiB)
 
 You can verify the downloaded installer in PowerShell before running it:
 
 ```powershell
-Get-FileHash -Algorithm SHA256 "Boss Detector_0.2.0_x64-setup.exe"
+Get-FileHash -Algorithm SHA256 "Boss.Detector_0.2.0_x64-setup.exe"
 ```
 
 The installer is **not code-signed**, so Windows SmartScreen may show "Windows protected your PC". After checking the SHA-256 against the release, choose **More info → Run anyway**.

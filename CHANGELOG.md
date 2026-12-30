@@ -1,4 +1,4 @@
-# Changelog / 更新日志
+﻿# Changelog / 更新日志
 
 All notable changes to Boss Detector are documented here. / Boss Detector 的主要变更记录于此。
 
@@ -8,14 +8,14 @@ All notable changes to Boss Detector are documented here. / Boss Detector 的主
 
 - **新增界面语言切换**：设置页新增“语言 / Language”，可选“跟随系统 / 中文 / English”，默认跟随 Windows 显示语言。切换立即生效，无需重启或重开相机；主界面、托盘菜单、提醒弹窗、文件选择对话框、状态与错误提示同步切换。
 - **新增双语文档**：英文 `README.md` 与中文 `README.zh-CN.md`，英文 `docs/user-guide.en.md` 与中文 `docs/user-guide.md`，并补充 `LICENSE`、`THIRD_PARTY_NOTICES.md` 与本更新日志。
-- **版本与安装包**：版本号更新为 0.2.0，安装包为 `Boss Detector_0.2.0_x64-setup.exe`；安装器界面提供简体中文与 English，根据 Windows 显示语言自动选择。
+- **版本与安装包**：版本号更新为 0.2.0，安装包为 `Boss.Detector_0.2.0_x64-setup.exe`；安装器界面提供简体中文与 English，根据 Windows 显示语言自动选择。
 - 语言偏好保存在本地设置中（`settings.json`），支持“跟随系统”解析；旧版设置文件缺少该字段时按“跟随系统”处理。
 
 ### English
 
 - **Interface language switching:** a new "Language / 语言" option in Settings with "Follow system / 中文 / English"; the default follows the Windows display language. The change takes effect immediately, without restarting the app or reopening the camera, and applies to the main window, tray menu, alert popup, file dialogs, and status/error messages.
 - **Bilingual documentation:** English `README.md` and Chinese `README.zh-CN.md`, English `docs/user-guide.en.md` and Chinese `docs/user-guide.md`, plus `LICENSE`, `THIRD_PARTY_NOTICES.md`, and this changelog.
-- **Version and installer:** version bumped to 0.2.0; the installer is `Boss Detector_0.2.0_x64-setup.exe`. The installer UI is available in Simplified Chinese and English and is chosen automatically from the Windows display language.
+- **Version and installer:** version bumped to 0.2.0; the installer is `Boss.Detector_0.2.0_x64-setup.exe`. The installer UI is available in Simplified Chinese and English and is chosen automatically from the Windows display language.
 - The language preference is stored in the local settings file (`settings.json`) and supports "Follow system"; older settings files without the field are treated as "Follow system".
 
 ## v0.1.1

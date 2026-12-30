@@ -1,6 +1,6 @@
-# Boss Detector 使用指南（v0.2.0）
+﻿# Boss Detector 使用指南（v0.2.0）
 
-> 适用于 Windows 10 22H2 x64 与 Windows 11 x64。当前版本未签名；安装包文件名为 `Boss Detector_0.2.0_x64-setup.exe`，SHA-256 校验值见 [Releases 页面](https://github.com/yaleyin/boss-detector/releases)随附的 `SHA256SUMS.txt`。可从 0.1.x 直接覆盖安装，已保存的档案与设置会保留。本指南有[英文版](user-guide.en.md)。
+> 适用于 Windows 10 22H2 x64 与 Windows 11 x64。当前版本未签名；安装包文件名为 `Boss.Detector_0.2.0_x64-setup.exe`，SHA-256 校验值见 [Releases 页面](https://github.com/yaleyin/boss-detector/releases)随附的 `SHA256SUMS.txt`。可从 0.1.x 直接覆盖安装，已保存的档案与设置会保留。本指南有[英文版](user-guide.en.md)。
 
 ## 1. 安装前准备
 
@@ -10,7 +10,7 @@
 
 ## 2. 安装与首次启动
 
-1. 双击 `Boss Detector_0.2.0_x64-setup.exe`。安装为当前用户，无需管理员权限；安装程序界面会根据 Windows 显示语言自动使用简体中文或 English。若 Boss Detector 正在运行（托盘驻留），安装程序会先自动结束正在运行的实例再覆盖文件；安装完成后重新启动即可。
+1. 双击 `Boss.Detector_0.2.0_x64-setup.exe`。安装为当前用户，无需管理员权限；安装程序界面会根据 Windows 显示语言自动使用简体中文或 English。若 Boss Detector 正在运行（托盘驻留），安装程序会先自动结束正在运行的实例再覆盖文件；安装完成后重新启动即可。
 2. **SmartScreen 提示**：本版本未做代码签名，Windows 可能显示“已保护你的电脑”。确认安装包来源可信后，点击“更多信息 → 仍要运行”。
 3. 安装完成后从开始菜单启动 **Boss Detector**。
 4. 首次打开会进入“**先确认相机可用**”步骤：页面只枚举相机设备，不会打开相机或点亮指示灯。

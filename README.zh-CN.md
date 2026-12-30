@@ -1,4 +1,4 @@
-# Boss Detector
+﻿# Boss Detector
 
 [English](README.md) | **简体中文**
 
@@ -27,18 +27,18 @@ Boss Detector 是一款 Windows 桌面应用：从照片学习目标人物，在
 
 从 [v0.2.0 发布页面](https://github.com/yaleyin/boss-detector/releases/tag/v0.2.0) 下载：
 
-- Windows 安装包：`Boss Detector_0.2.0_x64-setup.exe`
+- Windows 安装包：`Boss.Detector_0.2.0_x64-setup.exe`
 - 校验文件：`SHA256SUMS.txt`（随 Release 附带）
 
 **SHA-256**
 
-- `Boss Detector_0.2.0_x64-setup.exe` — `8904222c87cbdb395b4394ccab12ff5160f8f531bad2428bbc0b7d321af9cc83` (22,037,586 bytes / 21.02 MiB)
+- `Boss.Detector_0.2.0_x64-setup.exe` — `8904222c87cbdb395b4394ccab12ff5160f8f531bad2428bbc0b7d321af9cc83` (22,037,586 bytes / 21.02 MiB)
 - `boss-detector.exe` — `651af6e1b69f5ad472ea0c97b47056cd9eb8d8ba1c882076be2622a1b8520f33` (7,558,144 bytes / 7.21 MiB)
 
 运行前可在 PowerShell 中校验安装包：
 
 ```powershell
-Get-FileHash -Algorithm SHA256 "Boss Detector_0.2.0_x64-setup.exe"
+Get-FileHash -Algorithm SHA256 "Boss.Detector_0.2.0_x64-setup.exe"
 ```
 
 安装包**未做代码签名**，Windows SmartScreen 可能显示“已保护你的电脑”。核对 SHA-256 与发布页面一致后，选择“更多信息 → 仍要运行”。

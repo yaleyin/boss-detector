@@ -1,6 +1,6 @@
-# Boss Detector User Guide (v0.2.0)
+﻿# Boss Detector User Guide (v0.2.0)
 
-> Applies to Windows 10 22H2 x64 and Windows 11 x64. This release is unsigned; the installer file is `Boss Detector_0.2.0_x64-setup.exe`, and SHA-256 checksums are provided in `SHA256SUMS.txt` attached to the [Releases page](https://github.com/yaleyin/boss-detector/releases). You can install directly over 0.1.x; saved profiles and settings are kept. This guide is also available in [简体中文](user-guide.md).
+> Applies to Windows 10 22H2 x64 and Windows 11 x64. This release is unsigned; the installer file is `Boss.Detector_0.2.0_x64-setup.exe`, and SHA-256 checksums are provided in `SHA256SUMS.txt` attached to the [Releases page](https://github.com/yaleyin/boss-detector/releases). You can install directly over 0.1.x; saved profiles and settings are kept. This guide is also available in [简体中文](user-guide.md).
 
 ## 1. Before you install
 
@@ -10,7 +10,7 @@
 
 ## 2. Installation and first launch
 
-1. Double-click `Boss Detector_0.2.0_x64-setup.exe`. Installation is per-user and does not require administrator rights. The installer interface is shown in Simplified Chinese or English automatically according to the Windows display language. If Boss Detector is running (sitting in the tray), the installer first closes the running instance before overwriting files; start it again after installation.
+1. Double-click `Boss.Detector_0.2.0_x64-setup.exe`. Installation is per-user and does not require administrator rights. The installer interface is shown in Simplified Chinese or English automatically according to the Windows display language. If Boss Detector is running (sitting in the tray), the installer first closes the running instance before overwriting files; start it again after installation.
 2. **SmartScreen warning:** this release is not code-signed, so Windows may show "Windows protected your PC". After confirming that the installer comes from a trusted source, click **More info → Run anyway**.
 3. After installation, launch **Boss Detector** from the Start menu.
 4. On first launch you enter the "**Confirm the camera is available**" step: the page only enumerates camera devices and does not open the camera or turn on its indicator light.
