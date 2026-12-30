@@ -1,0 +1,24 @@
+[package]
+name = "boss-core"
+version = "0.2.0"
+edition = "2021"
+publish = false
+description = "Boss Detector core library: camera capture, motion gating, face matching, encrypted profiles and the detection engine state machine"
+
+[lib]
+name = "boss_core"
+path = "src/lib.rs"
+
+[dependencies]
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+image = { version = "0.25", default-features = false, features = ["jpeg", "png", "bmp", "webp"] }
+fast_image_resize = "6.2"
+# ONNX Runtime is loaded dynamically at runtime (see face::init_ort); the DLL path is supplied by the caller.
+ort = { version = "=2.0.0-rc.15", default-features = false, features = ["std", "load-dynamic"] }
+windows-core = "0.62"
+windows = { version = "0.62", features = ["Win32_Foundation", "Win32_System_Threading", "Win32_System_ProcessStatus", "Win32_System_Com", "Win32_Media_DirectShow", "Win32_Media_MediaFoundation", "Win32_Graphics_Gdi", "Win32_System_Variant", "Win32_System_Ole", "Win32_Security_Cryptography", "Win32_Storage_FileSystem"] }
+
+[profile.release]
+opt-level = 3
+debug = false

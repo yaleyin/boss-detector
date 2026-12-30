@@ -1,0 +1,42 @@
+# Dependencies and build output
+node_modules/
+.pnpm-store/
+dist/
+target/
+src-tauri/target/
+src-tauri/gen/
+crates/*/target/
+.cache/
+/release/
+
+# Local tooling, scratch data, and internal scripts
+.agent-teams/
+/spike/
+/tests/
+/packaging/
+/tools/
+/%SystemDrive%/
+.cachedshow_frame_stats.txt
+
+# Logs, temporary files, and local environment files
+*.log
+*.tmp
+.env*
+
+# Internal working documents (not part of the public repository)
+WORKLOG.md
+/docs/build.md
+/docs/acceptance-report.md
+/docs/review-report.md
+/docs/implementation-plan.md
+/docs/spike-*.md
+
+# NOTE: source tests are intentionally NOT ignored:
+#   - src/__tests__/**            (frontend tests)
+#   - crates/**/tests/**          (Rust integration tests)
+#   - src-tauri/tests/**          (Rust integration tests)
+#   - inline #[cfg(test)] tests in src/**, crates/**, src-tauri/**
+# Only the top-level /tests/ (internal acceptance material) is ignored.
+
+# Internal test evidence (never published)
+/src-tauri/evidence/
